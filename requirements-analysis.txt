@@ -1,0 +1,4 @@
+duckdb
+scipy
+statsmodels
+reportlab
